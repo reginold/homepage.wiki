@@ -1,0 +1,11 @@
+- nodejsとnpmのインストール
+	- ```curl -sL https://deb.nodesource.com/setup_8.x |  bash```
+	- ```apt-get install -y nodejs```
+
+- [react projectの作成方法](https://code.visualstudio.com/docs/nodejs/reactjs-tutorial)
+	- ```npm install -g create-react-app```
+	- ```create-react-app my-app```
+- docker run -p 3000:3000 --name [コンテナ名]　[イメージ名]
+- appフォルダーに実行する
+   - ```npm start```
+- web上では ```GPUのアドレス:3000``` を入力する
